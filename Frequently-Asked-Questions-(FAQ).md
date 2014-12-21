@@ -6,5 +6,4 @@
 `cd "C:\Program Files\Splunk\bin\scripts"`
 
 3. Create symbolic link with "mklink":
-
-`>mklink alert_handler.py ..\..\etc\apps\alert_manager\bin\alert_handler.py`
+`mklink alert_handler.py ..\..\etc\apps\alert_manager\bin\alert_handler.py`
