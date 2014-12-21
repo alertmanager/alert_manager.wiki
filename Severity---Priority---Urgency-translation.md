@@ -1,7 +1,7 @@
 <table>
 	<thead>
 		<tr>
-			<td>severity</td><td>priority</td><td>urgency</td>
+			<td>**severity**</td><td>**priority**</td><td>**urgency**</td>
 		</tr>
 	</thead>
 	<tbody>
