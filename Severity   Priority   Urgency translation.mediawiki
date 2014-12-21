@@ -1,7 +1,7 @@
 <table>
 	<thead>
-		<tr>
-			<td><b>severity</b></td><td>**priority**</td><td>**urgency**</td>
+		<tr style="background-color: #666666">
+			<td><b>severity</b></td><td><b>priority</b></td><td><b>urgency</b></td>
 		</tr>
 	</thead>
 	<tbody>
