@@ -1,6 +1,6 @@
 <table>
 	<thead>
-		<tr style="background-color: #666666">
+		<tr>
 			<td><b>severity</b></td><td><b>priority</b></td><td><b>urgency</b></td>
 		</tr>
 	</thead>
