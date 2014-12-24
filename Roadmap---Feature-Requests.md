@@ -5,6 +5,8 @@
 
 # Milestone v1.1
 * Custom incident handler
+	- Add custom python code whenever alert events occur, such as create new incident, assign to another user or change status and priority
+	- Manage external ticketing systems
 
 # Feature Requests
 # Prio 1
