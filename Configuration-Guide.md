@@ -1,5 +1,7 @@
 # Introduction
 
+The Alert Manager App extends the Splunk core alerting functionality with incident workflows and reporting.
+
 ## Alert Manager core concepts 
 
 ### Alerts & Incidents
