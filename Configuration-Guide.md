@@ -8,7 +8,7 @@ _Alert Manager_ can be also used to replace existing workflow solutions (eg. Inc
 
 _Alert Manager_ is built on top of Splunk's core alerting functionality, utilizing its main functionality. Instead of just doing a "fire and forget" action on the alert, _Alert Manager_ will store the state of an alert as an incident in a KV store.
 
-_Alert Manager_ was designed to easily integrate into existing environments by just adding a Alert Script to alerts that should be managed. Existing Alert Scripts can be integrated by _Alert Manager_'s pass-through capability.
+_Alert Manager_ was designed to easily integrate into existing environments by just adding a Alert Script to alerts that should be managed and adding the alert_manager role to the users that use the app or send alerts to the app. Existing Alert Scripts can be integrated by _Alert Manager_'s pass-through capability.
 
 ### Alerts & Incidents
 
