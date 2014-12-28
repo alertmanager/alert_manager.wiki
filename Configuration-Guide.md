@@ -10,7 +10,16 @@ _Alert Manager_ is built on top of Splunk's core alerting functionality, utilizi
 
 ### Alerts & Incidents
 
+It is important, to distinguish between the terms alerts and incidents. 
+
+The term alert is used for alerts triggered by a Splunk scheduled search. Alert metadata is indexed by default into an index named _alerts_.
+
+The term incident is used for enriched metadata around the alert. The data is stored in a KV store and some metadata is enriched using lookup tables (for dynamic customizations).
+
+Incidents are stored with metadata such as alert_time, job_id, owner, status, priority, ttl, etc.
+
 ### Incident Settings
+
 
 ### Severity, Priority and Urgency
 
