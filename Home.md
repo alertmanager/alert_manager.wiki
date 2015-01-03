@@ -34,5 +34,5 @@ The Alert Manager adds simple incident workflows to Splunk. The general purpose 
 - Incident enrichment with search data
 
 # Who we are?
-- Simon Balz <simon@balz.me>, Senior IT Consultant and Splunk Enthusiast since 2007
-- Mika Borner <mika.borner@gmail.com>, Senior IT Consultant and Splunk Enthusiast since ???
+- Simon Balz (<simon@balz.me>), Senior IT Consultant and Splunk Enthusiast since 2007
+- Mika Borner (<mika.borner@gmail.com>), Senior IT Consultant and Splunk Enthusiast since ???
