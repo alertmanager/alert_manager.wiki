@@ -14,9 +14,9 @@ _Alert Manager_ was designed to easily integrate into existing environments by j
 
 It is important, to distinguish between the terms alerts and incidents. 
 
-The term alert is used for alerts triggered by a Splunk scheduled search. Alert metadata is indexed by default into an index named _alerts_.
+The term _alert_ is used for alerts triggered by a Splunk scheduled search. Alert metadata is indexed by default into an index named _alerts_.
 
-The term incident is used for enriched metadata around the alert. The data is stored in a KV store and some metadata is enriched using lookup tables (for dynamic customizations).
+The term _incident_ is used for enriched metadata around the alert. The data is stored in a KV store and some metadata is enriched using lookup tables (for dynamic customizations).
 
 Incidents are stored with metadata such as alert_time, job_id, owner, status, priority, ttl, etc.
 
@@ -33,19 +33,19 @@ For more complex environments, incidents can be tagged with an arbitrary number 
 The incident's urgency is calculated using the alert's severity and the incident's priority setting. This is based on a lookup table named alert_urgencies. A sample lookup table has been provided. 
 
 $APP_HOME/lookup/alert_urgencies.csv.sample:
-`severity,priority,urgency  
-unknown,unknown,low  
-unknown,low,low  
-unknown,medium,low  
-...  
-informational,high,informational  
-informational,critical,informational  
-...  
-low,high,medium  
-low,critical,medium  
-...  
-fatal,high,critical  
-fatal,critical,critical  `
+`severity,priority,urgency  `
+`unknown,unknown,low  `
+`unknown,low,low  `
+`unknown,medium,low  `
+`...  `
+`informational,high,informational  `
+`informational,critical,informational  `
+`...  `
+`low,high,medium  `
+`low,critical,medium  `
+`...  `
+`fatal,high,critical  `
+`fatal,critical,critical  `
 
 To adjust the urgencies, create a new lookup table $APP_HOME/lookup/alert_urgencies.csv and edit $APP_HOME/local/transforms.conf to point to this new lookup table.
 
