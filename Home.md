@@ -1,6 +1,7 @@
 # Welcome
 Welcome to the Alert Manager wiki.
 There are a few important sub-pages we'd like to highlight:
+
 1. [Installation Guide](https://github.com/simcen/alert_manager/wiki/Installation-Guide)
 2. [Configuration Guide](https://github.com/simcen/alert_manager/wiki/Configuration-Guide)
 3. [User Guide](https://github.com/simcen/alert_manager/wiki/User-Guide)
