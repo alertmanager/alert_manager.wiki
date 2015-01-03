@@ -33,19 +33,19 @@ For more complex environments, incidents can be tagged with an arbitrary number 
 The incident's urgency is calculated using the alert's severity and the incident's priority setting. This is based on a lookup table named alert_urgencies. A sample lookup table has been provided. 
 
 $APP_HOME/lookup/alert_urgencies.csv.sample:
-> severity,priority,urgency
-> unknown,unknown,low
-> unknown,low,low
-> unknown,medium,low
-> ...
-> informational,high,informational
-> informational,critical,informational
-> ...
-> low,high,medium
-> low,critical,medium
-> ...
-> fatal,high,critical
-> fatal,critical,critical
+    severity,priority,urgency
+    unknown,unknown,low
+    unknown,low,low
+    unknown,medium,low
+    ...
+    informational,high,informational
+    informational,critical,informational
+    ...
+    low,high,medium
+    low,critical,medium
+    ...
+    fatal,high,critical
+    fatal,critical,critical
 
 To adjust the urgencies, create a new lookup table $APP_HOME/lookup/alert_urgencies.csv and edit $APP_HOME/local/transforms.conf to point to this new lookup table.
 
