@@ -1,8 +1,38 @@
 # Welcome
-Welcome to the Alert Manager wiki
+Welcome to the Alert Manager wiki.
+There are a few important sub-pages we'd like to highlight:
+1. [Installation Guide](https://github.com/simcen/alert_manager/wiki/Installation-Guide)
+2. [Configuration Guide](https://github.com/simcen/alert_manager/wiki/Configuration-Guide)
+3. [User Guide](https://github.com/simcen/alert_manager/wiki/User-Guide)
+4. [Demo Data Configuration Guide](https://github.com/simcen/alert_manager/wiki/Demo-Data-Configuration-Guide)
 
-# Table of Contents
-- Installation Guide: https://github.com/simcen/alert_manager/wiki/Installation-Guide
-- Configuration Guide: https://github.com/simcen/alert_manager/wiki/Configuration-Guide
-- User Guide: https://github.com/simcen/alert_manager/wiki/User-Guide
-- Demo Data Configuration Guide: https://github.com/simcen/alert_manager/wiki/Demo-Data-Configuration-Guide
+# Introducing the «Alert Manager»
+The Alert Manager adds simple incident workflows to Splunk. The general purpose is to provide a common app with dashboards in order to investigate fired alerts or notable events. It can be used with every Splunk alert and works as an extension on top of the Splunk built-in alerting mechanism. 
+
+- Awareness of your current operational situation with the incident posture dashboard
+- Analyze root cause of incidents with only a few clicks
+- Review and adjust the urgency of incidents to improve operations scheduling
+- Dispatch incidents to the person in charge
+- Track and report incident workflow KPIs
+- Tag and categorize incidents
+
+## Features
+- Works as scripted alert action to catch enriched metadata of fired alerts and write them to a configurable index
+- Each fired alert will create an incident
+- Incidents can be configured to run well-know Splunk scripted alert scripts
+- Incidents may be reassigned manually or auto-assigned to specific users
+- Incidents may be changed to another priority and status
+- Incidents can be configured to get auto-resolved when a new incident is created from the same alert
+- Incidents can be configured to get auto-resolved when the alert's ttl is reached
+
+## Limitations and Known Issues
+- E-mail notifications are currently not yet implented
+
+## Roadmap
+- Custom incident handlers to extend the alert manager’s functionality
+- Custom e-mail notifications based on templates
+- Incident enrichment with search data
+
+# Who we are?
+- Simon Balz <simon@balz.me>, Senior IT Consultant and Splunk Enthusiast since 2007
+- Mika Borner <mika.borner@gmail.com>, Senior IT Consultant and Splunk Enthusiast since ???
