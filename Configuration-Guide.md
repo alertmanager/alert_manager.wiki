@@ -33,19 +33,19 @@ For more complex environments, incidents can be tagged with an arbitrary number 
 The incident's urgency is calculated using the alert's severity and the incident's priority setting. This is based on a lookup table named alert_urgencies. A sample lookup table has been provided. 
 
 $APP_HOME/lookup/alert_urgencies.csv.sample:
-severity,priority,urgency
-unknown,unknown,low
-unknown,low,low
-unknown,medium,low
-...
-informational,high,informational
-informational,critical,informational
-...
-low,high,medium
-low,critical,medium
-...
-fatal,high,critical
-fatal,critical,critical
+> severity,priority,urgency
+> unknown,unknown,low
+> unknown,low,low
+> unknown,medium,low
+> ...
+> informational,high,informational
+> informational,critical,informational
+> ...
+> low,high,medium
+> low,critical,medium
+> ...
+> fatal,high,critical
+> fatal,critical,critical
 
 To adjust the urgencies, create a new lookup table $APP_HOME/lookup/alert_urgencies.csv and edit $APP_HOME/local/transforms.conf to point to this new lookup table.
 
@@ -56,11 +56,26 @@ _Alert Manager_ uses Splunk's built-in alert script facility. To still allow fur
 _Alert Manager_ allows incidents to be automatically assigned to owners. If no owner is selected, a default owner is assigned ( defined under Global Settings ). Owners can be selected amongst user defined under User Settings.
 
 ### Auto Resolve
+Splunk's alerting facility triggers on search results. Sometimes an incident is resolved if no further search-results are found. In this case the "Auto TTL Resolve" -function can be used.
+
+Another scenario could be, that an alert keeps reoccurring many times before an incident owner can find the root cause and fix the problem. This may cause a lot of incidents in the "new"-state. To close these previously opened incidents, the Auto Previous Resolve -function can be used.  
 
 #### Auto TTL Resolve
+To use the Auto TTL Resolve feature, the expiration time of the triggered alert time should be set. E.g. if an alert search runs every 15 Minutes, the expiration time should also be set to 15 Minutes.
 
+E.g. the first alert fires at 1:00am and creates an incident. The next scheduled alert runs at 1:15am without results. The first alert from 1:00am will expire at 1:15am and the incident will be automatically resolved with status auto_ttl_resolve.
+
+#### Auto Previous Resolve
+The Auto Previous Resolve feature closes previous incident in status "new"
+
+E.g. the first alert fires at 1:00am and creates an incident. The next scheduled alert fires at 1:15am and opens a new incident. If the first incident from 1:00am is still in status "new", it will be automatically resolved with status auto_previous_resolve. In case, the first incident's status was changed, it will not be resolved and it's status will be preserved.
 
 # Configure Alerts
+For alerts to be managed by _Alert Manager_ a few per-requisites have to be fulfilled.
+
+The scheduled alert has to run a scripted alert script "alert_handler.py". Enable "Run a script" under the Splunk Saved Searches configuration page, and add the script name into the text field. 
+
+The alert has to be run by a user with the alert_manager role. This is needed for the alert_handler.py script to be able to ingest alert metadata into the index "alerts".
 
 # Configure Incident Settings
 By default, the table shows all alerts that are managed by _Alert Manager_ (indicated by the _key column). Depending on the App context drop-down selection, alerts that are readable by the logged in user's role, are displayed. Unmanaged alerts do not yet have a _key set.  
