@@ -63,10 +63,10 @@ $APP_HOME/lookup/alert_urgencies.csv.sample:
 To adjust the urgencies, create a new lookup table $APP_HOME/lookup/alert_urgencies.csv and edit $APP_HOME/local/transforms.conf to point to this new lookup table.
 
 ### Alert Scripts
-_Alert Manager_ uses Splunk's built-in alert script facility. To still allow further or existing alert scripts to run, _Alert Manager_ passes through all shell option to an optional alert script.
+_Alert Manager_ uses Splunk's built-in alert script facility. To allow further or existing alert scripts to still run, _Alert Manager_ passes all shell options through to an optional alert script.
 
 ### Auto Assignment
-_Alert Manager_ allows incidents to be automatically assigned to owners. If no owner is selected, a default owner is assigned ( defined under Global Settings ). Owners can be selected amongst user defined under User Settings.
+_Alert Manager_ allows incidents to be automatically assigned to owners. If no owner is selected, a default owner is assigned ( defined under Global Settings ). Owners can be selected amongst user defined under _User Settings_.
 
 ### Auto Resolve
 Splunk's alerting facility triggers on search results. Sometimes an incident is resolved if no further search-results are found. In this case the "Auto TTL Resolve" -function can be used.
