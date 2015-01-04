@@ -30,35 +30,7 @@ Categorization is used to group incidents. Categorization can be used to filter 
 For more complex environments, incidents can be tagged with an arbitrary number of tags. Incidents can be filtered on the Incident Posture.
 
 ### Severity, Priority and Urgency
-The incident's urgency is calculated using the alert's severity and the incident's priority setting. This is based on a lookup table named alert_urgencies. A sample lookup table has been provided. 
-
-$APP_HOME/lookup/alert_urgencies.csv.sample:
-`severity,priority,urgency  `
-
-`unknown,unknown,low  `
-
-`unknown,low,low  `
-
-`unknown,medium,low  `
-
-`...  `
-
-`informational,high,informational  `
-
-`informational,critical,informational  `
-
-`...  `
-
-`low,high,medium  `
-
-`low,critical,medium  `
-
-`...  `
-
-`fatal,high,critical  `
-
-`fatal,critical,critical  `
-
+The incident's urgency is calculated using the alert's severity and the incident's priority setting. This is based on a lookup table named alert_urgencies. A [sample](https://github.com/simcen/alert_manager/wiki/Severity---Priority---Urgency-translation-%28Sample%29) lookup table has been provided under $APP_HOME/lookup/alert_urgencies.csv.sample.
 
 To adjust the urgencies, create a new lookup table $APP_HOME/lookup/alert_urgencies.csv and edit $APP_HOME/local/transforms.conf to point to this new lookup table.
 
