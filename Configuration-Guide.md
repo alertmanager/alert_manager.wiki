@@ -51,16 +51,16 @@ To use the Auto TTL Resolve feature, the expiration time of the triggered alert 
 E.g. the first alert fires at 1:00am and creates an incident. The next scheduled alert runs at 1:15am without results. The first alert from 1:00am will expire at 1:15am and the incident will be automatically resolved with status auto_ttl_resolve.
 
 #### Auto Previous Resolve
-The Auto Previous Resolve feature closes previous incident in status "new"
+The Auto Previous Resolve feature closes previous incident in status "new".
 
 E.g. the first alert fires at 1:00am and creates an incident. The next scheduled alert fires at 1:15am and opens a new incident. If the first incident from 1:00am is still in status "new", it will be automatically resolved with status auto_previous_resolve. In case, the first incident's status was changed, it will not be resolved and it's status will be preserved.
 
 # Configure Alerts
 For alerts to be managed by _Alert Manager_ a few per-requisites have to be fulfilled.
 
-The scheduled alert has to run a scripted alert script "alert_handler.py". Enable "Run a script" under the Splunk Saved Searches configuration page, and add the script name into the text field. 
+The scheduled alert has to run a scripted alert script `alert_handler.py`. Enable "Run a script" under the Splunk Saved Searches configuration page, and add the script name into the text field. 
 
-The alert has to be run by a user with the alert_manager role. This is needed for the alert_handler.py script to be able to ingest alert metadata into the index "alerts".
+The alert has to be run by a user with the alert_manager role. This is needed for the `alert_handler.py` script to be able to ingest alert metadata into the index `alerts`.
 
 # Configure Incident Settings
 By default, the table shows all alerts that are managed by _Alert Manager_ (indicated by the _key column). Depending on the App context drop-down selection, alerts that are readable by the logged in user's role, are displayed. Unmanaged alerts do not yet have a _key set.  
@@ -79,7 +79,7 @@ Tags have to be entered as a space separated list.
 A priority can be assigned to an alert. Following values are available: unknown, low, medium, high, critical.
 
 ## Alert Scripts
-An alert script placed under $SPLUNK_HOME/bin/scripts/
+An alert script placed under `$SPLUNK_HOME/bin/scripts/`
 
 ## Auto Assignment
 Checkbox to enable/disable auto-assignment. If auto_assigned is enabled under column auto_assign, the incident will be assigned to the value in column auto_assign_owner.
