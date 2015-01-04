@@ -58,10 +58,24 @@ The dashboard allows filtering of incidents by attribute and by time-range.
 ![State Transitions](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/state_transitions.png)
 
 ## KPI Report - Resolved Incidents
+
+The KPI report "Resolved Incidents" shows basic KPIs about resolved incidents. The average duration until an incident is solved can be displayed, as well as the number of resolved incidents.
+
+KPIs can be reported over a user-defined time-range, the resolve-type and a set of series and split-by clauses (alert, category, urgency, owner).
+
+The KPIs are presented as charts and tables.
+
 ![KPI Report - Resolved Incidents](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/kpi_report_resolved_incidents.png)
 
 ## KPI Report - Incident Status
+
+The KPI report "Incident Status" shows basic KPIs over incident status changes and incidents, that have been for a long time in status new are shown in a table. 
+
+The average duration KPI chart can be adjusted and filtered by time-range, status. The chart can by adjusted by setting a split-by value (alert, category, urgency and owner).
+
 ![KPI Report - Incident Status](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/kpi_report_incident_status.png)
 
 # Data Model
+_Alert Manager_ delivers its own datamodel `Alert Manager`. The data model objects can be directly accessed through the App's Pivot menu.
+
 ![Datamodel](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/datamodel.png)
