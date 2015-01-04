@@ -22,9 +22,11 @@ This view shows meta-data about the incident (Details), as well as table contain
 
 ![Incident Posture Details](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_posture_details.png)
 
-To edit the owner, status or priority of the incident press the edit icon ![Edit Icon](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/edit_icon.png)
+To edit the owner, status or priority of the incident press the edit icon ![Edit Icon](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/edit_icon.png). This will open a dialogue window, where the priority, owner or status can be changed. Optionally a comment can be added.
 
 ![Incident Posture Edit](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_posture_edit.png)
+
+
 
 # Reports 
 
