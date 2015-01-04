@@ -18,10 +18,11 @@ The lower section of the incident posture shows information about incidents. A f
 
 For each incident, additional details can be displayed by clicking on the arrow icon in the `i` column. A detail view is then opened.
 
-This view shows meta-data about the incident, as well as table containing information about status changes of the incident.
+This view shows meta-data about the incident (Details), as well as table containing information about status changes of the incident (History).
 
 ![Incident Posture Details](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_posture_details.png)
 
+To edit the owner, status or priority of the incident press the edit icon ![Edit Icon](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/edit_icon.png)
 
 ![Incident Posture Edit](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_posture_edit.png)
 
