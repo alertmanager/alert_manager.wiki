@@ -1,7 +1,18 @@
 # Introduction
+This chapter describes the user interface of _Alert Manager_. The user interface consists of the incident posture and reporting functionality.
 
 # Incident Posture
+The incident posture is used to give an overview about incidents. 
+
+The top part of the incident posture shows all open incidents within the selected time range. The number of open incidents are split into urgency levels (informational, low, medium, high and critical). A small number prefixed with a positive/negative sign, displays the difference of open incidents compared to the previous time period. 
+
+E.g. if the time-picker is set to "Last 24 hours", the increase/decrease of the count of open incidents compared to the previous 24 hours of the selected timerange is displayed. 
+
+An arrow shows if the trend is increasing or decreasing.
+
 ![Incident Posture](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_posture.png)
+
+
 
 ![Incident Posture Details](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_posture_details.png)
 
