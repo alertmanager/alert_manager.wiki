@@ -30,9 +30,9 @@ Categorization is used to group incidents. Categorization can be used to filter 
 For more complex environments, incidents can be tagged with an arbitrary number of tags. Incidents can be filtered on the Incident Posture.
 
 ### Severity, Priority and Urgency
-The incident's urgency is calculated using the alert's severity and the incident's priority setting. This is based on a lookup table named alert_urgencies. A [sample](https://github.com/simcen/alert_manager/wiki/Severity---Priority---Urgency-translation-%28Sample%29) lookup table has been provided under $APP_HOME/lookup/alert_urgencies.csv.sample.
+The incident's urgency is calculated using the alert's severity and the incident's priority setting. This is based on a lookup table named `alert_urgencies`. A [sample](https://github.com/simcen/alert_manager/wiki/Severity---Priority---Urgency-translation-%28Sample%29) lookup table has been provided under `$APP_HOME/lookup/alert_urgencies.csv.sample`.
 
-To adjust the urgencies, create a new lookup table $APP_HOME/lookup/alert_urgencies.csv and edit $APP_HOME/local/transforms.conf to point to this new lookup table.
+To adjust the urgencies, create a new lookup table `$APP_HOME/lookup/alert_urgencies.csv` and edit `$APP_HOME/local/transforms.conf` to point to this new lookup table.
 
 ### Alert Scripts
 _Alert Manager_ uses Splunk's built-in alert script facility. To allow further or existing alert scripts to still run, _Alert Manager_ passes all shell options through to an optional alert script.
