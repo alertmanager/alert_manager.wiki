@@ -35,5 +35,11 @@
 		<tr><td>critical</td><td>medium</td><td>high</td></tr>
 		<tr><td>critical</td><td>high</td><td>critical</td></tr>
 		<tr><td>critical</td><td>critical</td><td>critical</td></tr>
+                <tr><td>fatal</td><td>unknown</td><td>high</td></tr>
+		<tr><td>fatal</td><td>low</td><td>critical</td></tr>
+		<tr><td>fatal</td><td>medium</td><td>critical</td></tr>
+		<tr><td>fatal</td><td>high</td><td>critical</td></tr>
+		<tr><td>fatal</td><td>critical</td><td>critical</td></tr>
+
 	</tbody>
 </table>
