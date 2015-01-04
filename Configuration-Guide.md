@@ -23,6 +23,8 @@ Incidents are stored with metadata such as alert_time, job_id, owner, status, pr
 ### Incident Settings
 To define, which alerts should create incidents within _Alert Manager_ , select the item _Incident Settings_ under the _Settings_ menu.
 
+![Incident Settings](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_settings.png)
+
 ### Categorization
 Categorization is used to group incidents. Categorization can be used to filter incidents on the Incident Posture dashboard and run category statistics. There are two attributes can be used: category and subcategory.  
 
