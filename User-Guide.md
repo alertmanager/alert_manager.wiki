@@ -40,11 +40,21 @@ _Alert Manager_ contains a set of reports to get an overview about incidents and
 
 ## Incident Overview
 
-The incident overview dashboard shows charts about incidents
+The incident overview dashboard shows a timechart about incidents a user-defined timerange.
+
+The timechart can be split by alert, category, severity, status, urgency, priority and owner.
+
+Three charts show incidents by urgency, statsus and owner over the selected time-range.
 
 ![Incident Overview](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_overview.png)
 
 ## State Transitions
+The state transitions dashboard shows incident transition information as a Sankey visualisation.
+
+Hovering over the status shows the number of incidents passing/reaching that state.
+
+The dashboard allows filtering of incidents by attribute and by time-range.
+
 ![State Transitions](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/state_transitions.png)
 
 ## KPI Report - Resolved Incidents
