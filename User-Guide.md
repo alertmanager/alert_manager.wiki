@@ -26,13 +26,24 @@ To edit the owner, status or priority of the incident press the edit icon ![Edit
 
 ![Incident Posture Edit](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_posture_edit.png)
 
+## Drilldown
+Drilldowns can be used to find information about the cause of an incident. There are two ways to run drilldowns.
 
+Klicking on an event, opens a in-page drilldown table below the "Recent Incidents"-table. This works as long as the alert's results are available (depending on the TTL setting of the alert).
+
+![Incident Posture Drilldown](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_posture_drilldown.png)
+
+Alternatively, the original search can be run again by clicking on the looking glass icon ![Looking glass icon](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/looking_glass_icon.png). This is helpful for root cause analysis, when the cause for an incident is not fully clear and further investigation have to be done based on the actual events.
 
 # Reports 
-
+_Alert Manager_ contains a set of reports to get an overview about incidents and also for basic KPI reporting.
 
 ## Incident Overview
+
+The incident overview dashboard shows charts about incidents
+
 ![Incident Overview](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_overview.png)
+
 ## State Transitions
 ![State Transitions](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/state_transitions.png)
 
