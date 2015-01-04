@@ -1,6 +1,11 @@
 # Introduction
 
 # Incident Posture
+![Incident Posture](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_posture.png)
+
+![Incident Posture Details](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_posture_details.png)
+
+![Incident Posture Edit](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_posture_edit.png)
 
 # Reports 
 
@@ -15,3 +20,6 @@
 
 ## KPI Report - Incident Status
 ![KPI Report - Incident Status](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/kpi_report_incident_status.png)
+
+# Data Model
+![Datamodel](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/datamodel.png)
