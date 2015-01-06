@@ -25,6 +25,8 @@ There are two main reasons why we are using _users_ in our app:
 
 ## What is the difference between built-in and Alert Manager users?
 **Built-in users** are traditional Splunk users. They can be used to re-assign incidents and receive notifications as long as the built-in user repository is activated (see User settings in the Alert Manager).
+
 **Alert Manager users** are _virtual_ users configured in the Alert Manager only. The primary usage of these users is to represent user or group accounts outside of Splunk.
-Example 1: You wan't to notify or dispatch an incident to a Domain controller admin when a new Incident has been created, but the admin has no account in Splunk
-Example 2: You wan't to send a notification to a mailing list without having to create a dedicated Splunk user for this purpose.
+
+- Example 1: You wan't to notify or dispatch an incident to a Domain controller admin when a new Incident has been created, but the admin has no account in Splunk
+- Example 2: You wan't to send a notification to a mailing list without having to create a dedicated Splunk user for this purpose.
