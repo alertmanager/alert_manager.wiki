@@ -16,3 +16,15 @@ The alert manager script (alert_handler.py) is used "globally", so independent t
 
 3. Create symbolic link with "mklink":
 `mklink alert_handler.py ..\..\etc\apps\alert_manager\bin\alert_handler.py`
+
+
+## How should I understand users?
+There are two main reasons why we are using _users_ in our app:
+1. Incident assignment: Dispatch incident investigation tasks to other collegues
+2. Notifications: Receive notifications at different stages by e-mail
+
+## What is the difference between built-in and Alert Manager users?
+**Built-in users** are traditional Splunk users. They can be used to re-assign incidents and receive notifications as long as the built-in user repository is activated (see User settings in the Alert Manager).
+**Alert Manager users** are _virtual_ users configured in the Alert Manager only. The primary usage of these users is to represent user or group accounts outside of Splunk.
+Example 1: You wan't to notify or dispatch an incident to a Domain controller admin when a new Incident has been created, but the admin has no account in Splunk
+Example 2: You wan't to send a notification to a mailing list without having to create a dedicated Splunk user for this purpose.
