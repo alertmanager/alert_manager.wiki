@@ -3,7 +3,7 @@
 ## What is the difference between severity, priority and urgency?
 The severity is taken from the alert («alert.severity» property in savedsearches.conf). 
 Additionaly, each incident needs to be configured with a priority. For newly created incidents, the alert manager uses the priority specified in the incidents settings (or the default priority from the app setup if the aren't incident settings for that alert). Later, the priority can be changed using the incident posture dashboard.
-The combination of «severity» and «priority» results in «urgency». Those resulting combinations can be found [in a seperate wiki page](https://github.com/simcen/alert_manager/wiki/Severity---Priority---Urgency-translation).
+The combination of «severity» and «priority» results in «urgency». Those resulting combinations can be found [in a seperate wiki page](https://github.com/simcen/alert_manager/wiki/Severity---Priority---Urgency-translation-(Sample)).
 
 
 ## Why do I have to create a symbolic link in $SPLUNK_HOME/bin/scripts?
