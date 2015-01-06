@@ -20,6 +20,7 @@ The alert manager script (alert_handler.py) is used "globally", so independent t
 
 ## How should I understand users?
 There are two main reasons why we are using _users_ in our app:
+
 1. Incident assignment: Dispatch incident investigation tasks to other collegues
 2. Notifications: Receive notifications at different stages by e-mail
 
