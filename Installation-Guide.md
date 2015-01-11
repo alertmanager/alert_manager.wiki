@@ -1,5 +1,5 @@
 # Introduction
-This topic describes the techniques used by the Alert Manager and how to install it.
+This topic provides technical explanations around the Alert Manager app.
 
 ## Prerequisites
 - All indexers and search heads require Splunk Enterprise version **6.2 or later**.
@@ -34,11 +34,44 @@ As described above, the App writes different data and uses the Splunk framework 
 	- Provide 3rd party visualizations
 
 # Deploy and configure
+In this chapter, we provide information how to install the Alert Manager app.
+Have a look at the [**Configuration Guide**](https://github.com/simcen/alert_manager/wiki/Configuration-Guide) to learn how to get data into the Alert Manager.
 
 ## Before you install
---> decide which index to be used
+1. Decide if you want to use the Alert Managers default index **alerts** or not
+2. Check if your Splunk installation fits the [**prerequisites**](https://github.com/simcen/alert_manager/wiki/Installation-Guide#prerequisites)
+
+## Deployment Matrix
+<table>
+	<tr>
+		<td></td>
+		<td>Alert Manager</td>
+		<td>Technology Add-on for Alert Manager</td>
+		<td>Supporting Add-on for Alert Manager Demo Data</td>
+	</tr>
+    <tr>
+        <td>Search Head</td>
+        <td>x</td>
+        <td>x</td>
+        <td>x</td>
+    </tr>
+    <tr>
+    	<td>Indexer</td>
+    	<td></td>
+    	<td>x</td>
+    	<td></td>
+    </tr>
+</table>
 
 ## Install the Technology Add-on for Alert Manager
+As a first step is to download and install the Alert manager add-on.
+The Add-on provides configuration for:
+- Index
+- Event breaking and timestamp recognition configuration for Alert Manager events
+- Field extractions
+
+1. Download the [latest](https://github.com/simcen/TA-alert_manager/archive/master.zip) add-on
+2. Unpack and upload the add-on 
 
 ### Configure the Add-on
 
