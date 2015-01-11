@@ -99,7 +99,8 @@ The Alert Manager App contains the core functionalities and configurations.
 5. Restart Splunk
 
 ## Configure App settings
-There are two ways to configure the basic app settings.
+There are two ways to configure the basic app settings:
+
 1. Through the App settings page 
 2. With alert_manager.conf
 
