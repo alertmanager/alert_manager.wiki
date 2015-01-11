@@ -123,6 +123,7 @@ For **Linux** systems:
 1. Open a command line
 2. Switch to `$SPLUNK_HOME/bin/scripts`
 3. Create a symlink:
+
 `ln -s ../../etc/apps/alert_manager/bin/alert_handler.py alert_handler.py`
 
 For **Windows** systems:
@@ -130,4 +131,5 @@ For **Windows** systems:
 1. Open a command prompt with administrative privileges (hit "Start", type "cmd", Right-click "cmd.exe", click "Run as administrator"
 2. Switch to `$SPLUNK_HOME/bin/scripts`
 3. Create a symlink:
+
 `mklink alert_handler.py ..\..\etc\apps\alert_manager\bin\alert_handler.py`
