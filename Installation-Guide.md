@@ -28,7 +28,7 @@ As described above, the App writes different data and uses the Splunk framework 
 	- Write events to the index
 	- Add/retrieve data from the App Key Value Store
 	- Manage app configuration
--[**Splunk JS Stack**](http://dev.splunk.com/view/webframework-splunkjsstack/SP-CAAAESV)
+- [**Splunk JS Stack**](http://dev.splunk.com/view/webframework-splunkjsstack/SP-CAAAESV)
 	- Extend Splunk dashboards with workflow functionalities
 	- Extend and enhance Splunk visualization components (Single value, Tables, ...)
 	- Provide 3rd party visualizations
