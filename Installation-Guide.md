@@ -110,3 +110,22 @@ We recommend to use the App settings page, as there will be a configuration vali
 - Change the index according to your decision whether to use the default one (named **alerts**) or your custom index. Either change it in the Alert Manager's setup page or in alert_manager.conf
 - Have a look at `$SPLUNK_HOME/etc/apps/alert_manager/README/alert_manager.conf.spec` for a full configuration reference
 - Set **is_configured** to the value "1" (without quotes) in `$SPLUNK_HOME/etc/apps/alert_manager/local/app.conf` inside the "[install]" stanza to hide the App setup page in case you configured the App with the config file
+
+## Link the alert_handler.py script
+
+**Note:** This step is required to get the alert manager running.
+
+Since the Alert Manager works as a scripted alert action and Splunk only accepts global alert scripts in `$SPLUNK_HOME/bin/scripts`, we decided to link our alert script from the app the the scripts folder. With the symlink we can ensure that app updates will also apply for the alert handler script.
+If you have any ideas how to improve this step, let us know!
+
+For Linux systems:
+1. Open a command line
+2. Switch to `$SPLUNK_HOME/bin/scripts`
+3. Create a symlink:
+`ln -s ../../etc/apps/alert_manager/bin/alert_handler.py alert_handler.py`
+
+For Windows systems:
+1. Open a command prompt with administrative privileges (hit "Start", type "cmd", Right-click "cmd.exe", click "Run as administrator"
+2. Switch to `$SPLUNK_HOME/bin/scripts`
+3. Create a symlink:
+`mklink alert_handler.py ..\..\etc\apps\alert_manager\bin\alert_handler.py`
