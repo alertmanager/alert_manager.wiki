@@ -133,3 +133,5 @@ For **Windows** systems:
 3. Create a symlink:
 
 `mklink alert_handler.py ..\..\etc\apps\alert_manager\bin\alert_handler.py`
+
+After finishing this step, you're ready to configure Splunk alerts to appear in the Alert Manager. Please proceed to the [**Configuration Guide**](https://github.com/simcen/alert_manager/wiki/Configuration-Guide) for further instructions.
