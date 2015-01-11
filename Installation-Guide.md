@@ -73,6 +73,8 @@ The Add-on provides configuration for:
 1. Download the [latest](https://github.com/simcen/TA-alert_manager/archive/master.zip) add-on
 2. Unpack and upload the add-on according to the [**Deployment Matrix**](https://github.com/simcen/alert_manager/wiki/Installation-Guide#deployment-matrix)
 3. **IMPORTANT:** Make sure, the app folder name in $SPLUNK_HOME/etc/apps is **TA-alert_manager** (Downloading apps from git and uploading them to Splunk will result in wrong folder names)
+4. Configure the Add-on (see the chapter below)
+5. Restart Splunk
 
 ### Configure the Add-on
 If you decided to not use the default index **alerts**, create a copy of `$SPLUNK_HOME/etc/apps/TA-alert_manager/default/indexes.conf` to `$SPLUNK_HOME/etc/apps/TA-alert_manager/local/indexes.conf` and disable the index:
@@ -88,6 +90,22 @@ If you decided to not use the default index **alerts**, create a copy of `$SPLUN
 > disabled = true
 
 ## Install the Alert Manager App
+The Alert Manager App contains the core functionalities and configurations.
+
+1. Download the [latest](https://github.com/simcen/alert_manager/archive/master.zip) app
+2. Unpack and upload the app according to the [**Deployment Matrix**](https://github.com/simcen/alert_manager/wiki/Installation-Guide#deployment-matrix)
+3. **IMPORTANT:** Make sure, the app folder name in $SPLUNK_HOME/etc/apps is **alert_manager** (Downloading apps from git and uploading them to Splunk will result in wrong folder names)
+4. Configure the App (see the chapter below)
+5. Restart Splunk
 
 ## Configure App settings
---> Use app setup or alert_manager.conf
+There are two ways to configure the basic app settings.
+1. Through the App settings page 
+2. With alert_manager.conf
+
+We recommend to use the App settings page, as there will be a configuration validation. To use the App settings page, restart Splunk after you've installed the App and open the app. If you visit the App the first time, the App settings page will open automatically.
+
+**Notes:**
+- Change the index according to your decision whether to use the default one (named **alerts**) or your custom index. Either change it in the Alert Manager's setup page or in alert_manager.conf
+- Have a look at `$SPLUNK_HOME/etc/apps/alert_manager/README/alert_manager.conf.spec` for a full configuration reference
+- Set **is_configured** to the value "1" (without quotes) in `$SPLUNK_HOME/etc/apps/alert_manager/local/app.conf` inside the "[install]" stanza to hide the App setup page in case you configured the App with the config file
