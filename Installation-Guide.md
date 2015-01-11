@@ -75,17 +75,13 @@ The Add-on provides configuration for:
 3. **IMPORTANT:** Make sure, the app folder name in $SPLUNK_HOME/etc/apps is **TA-alert_manager** (Downloading apps from git and uploading them to Splunk will result in wrong folder names)
 
 ### Configure the Add-on
-If you decided to not use the default index **alerts**, create a copy of $SPLUNK_HOME/etc/apps/TA-alert_manager/default/indexes.conf to $SPLUNK_HOME/etc/apps/TA-alert_manager/local/indexes.conf and disable the index:
+If you decided to not use the default index **alerts**, create a copy of `$SPLUNK_HOME/etc/apps/TA-alert_manager/default/indexes.conf` to `$SPLUNK_HOME/etc/apps/TA-alert_manager/local/indexes.conf` and disable the index:
 
-`[alerts]
-
-homePath   = $SPLUNK_DB/alerts/db
-
-coldPath   = $SPLUNK_DB/alerts/colddb
-
-thawedPath = $SPLUNK_DB/alerts/thaweddb
-
-disabled = true`
+> [alerts]
+> homePath   = $SPLUNK_DB/alerts/db
+> coldPath   = $SPLUNK_DB/alerts/colddb
+> thawedPath = $SPLUNK_DB/alerts/thaweddb
+> disabled = true
 
 ## Install the Alert Manager App
 
