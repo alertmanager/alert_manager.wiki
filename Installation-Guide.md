@@ -76,7 +76,7 @@ The Add-on provides configuration for:
 
 ### Configure the Add-on
 If you decided to not use the default index **alerts**, create a copy of $SPLUNK_HOME/etc/apps/TA-alert_manager/default/indexes.conf to $SPLUNK_HOME/etc/apps/TA-alert_manager/local/indexes.conf and disable the index:
-$SPLUNK_HOME/etc/apps/TA-alert_manager/local/indexes.conf:
+
 `[alerts]
 homePath   = $SPLUNK_DB/alerts/db
 coldPath   = $SPLUNK_DB/alerts/colddb
