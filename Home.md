@@ -30,11 +30,13 @@ The Alert Manager adds simple incident workflows to Splunk. The general purpose 
 ## Limitations and Known Issues
 - The alert manager doesn't work when 'alert mode' is set to 'once per result'. Use 'once per search'.
 - E-mail notifications are currently not yet implented
+- Currently only static priorities can be assigned to incidents. A future release will use entity priority information for urgency calculations.
 
 ## Roadmap
 - Custom incident handlers to extend the alert manager’s functionality
 - Custom e-mail notifications based on templates
 - Incident enrichment with search data
+- Urgency calculation based on entity priority information
 
 See the [Full roadmap here](https://github.com/simcen/alert_manager/wiki/Roadmap-and-Feature-Requests).
 
