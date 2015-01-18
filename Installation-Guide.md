@@ -3,7 +3,6 @@ This topic provides technical explanations around the Alert Manager app.
 
 ## Prerequisites
 - All indexers and search heads require Splunk Enterprise version **6.2 or later**.
-- All Splunk universal forwarders require Splunk Enterprise version **6.2 or later**.
 
 ## How does it work
 The Alert Manager works as a generic **scripted alert action** in Splunk, callert **alert_handler.py**.
