@@ -9,7 +9,7 @@ There are a few important sub-pages we'd like to highlight:
 5. [FAQ](https://github.com/simcen/alert_manager/wiki/Frequently-Asked-Questions-(FAQ))
 
 # Introducing the «Alert Manager»
-The Alert Manager adds simple incident workflows to Splunk. The general purpose is to provide a common app with dashboards in order to investigate fired alerts or notable events. It can be used with every Splunk alert and works as an extension on top of the Splunk built-in alerting mechanism. 
+The Alert Manager adds simple incident workflows to Splunk. The general purpose is to provide a common app with dashboards in order to investigate fired alerts or notable events. It can be used with every Splunk alert and works as an extension on top of Splunk's built-in alerting mechanism. 
 
 - Awareness of your current operational situation with the incident posture dashboard
 - Analyze root cause of incidents with only a few clicks
@@ -19,11 +19,11 @@ The Alert Manager adds simple incident workflows to Splunk. The general purpose 
 - Tag and categorize incidents
 
 ## Features
-- Works as scripted alert action to catch enriched metadata of fired alerts and write them to a configurable index
-- Each fired alert will create an incident
-- Incidents can be configured to run well-know Splunk scripted alert scripts
-- Incidents may be reassigned manually or auto-assigned to specific users
-- Incidents may be changed to another priority and status
+- Works as scripted alert action to catch enriched metadata of fired alerts and stores them in a configurable separate index
+- Each fired alert creates an incident
+- Configured incidents to run well-known scripted alert scripts
+- Reassign incidents manually or auto-assign them to specific users
+- Change incidents to another priority and status
 - Incidents can be configured to get auto-resolved when a new incident is created from the same alert
 - Incidents can be configured to get auto-resolved when the alert's ttl is reached
 
