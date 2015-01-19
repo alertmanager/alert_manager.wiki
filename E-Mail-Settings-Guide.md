@@ -60,9 +60,11 @@ As soon as the alerts appear in the **E-Mail Settings** panel, you can select a 
 **Note:** Initially, you have to configure _all_ alerts and templates to be able to save the settings.
 
 ## Available Actions ##
-Currently, the Alert Manager supports these actions / stages in the incident process, where e-mail can be sent:
+Currently, the Alert Manager supports these actions / stages in the incident process, where e-mail can be sent.
+For some actions, additional conditions must be satisfied, unless an e-mail will be sent by the Alert Manager.
+
 <table>
-<tr><td><strong>Action name</strong><td><strong>Description</strong></td><td><strong>Additional conditions</strong></td></tr>
-<tr><td>notify_user</td><td>Send an e-mail notification whenever an incident has been created and assigned or auto-assigned to a user</td><td></tr>
+<tr><td><strong>Action name</strong></td><td><strong>Additional conditions</strong></td><td><strong>Description</strong></td></tr>
+<tr><td>notify_user</td><td>Enable "notify_user" for users (see the User Settings page)</td><td>Send an e-mail notification whenever an incident has been created and assigned or auto-assigned to a user</td></tr>
 </table>
 
