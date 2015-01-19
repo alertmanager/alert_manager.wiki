@@ -27,9 +27,15 @@ To add new templates, follow these steps:
 4. Fill all the cells with your personal settings
 5. Click "Save Templates"
 
+**Notes:**
+- The "email_from" field can contain either an email address only, e.g. "foo@bar.com" (without quotes), or a full-qualified SMTP from-address including a name, e.g. "Foo Bar <foo@bar.com>" (without quotes)
+- The "email_subject" string will be parsed as Django template as well, so it can contain tokens
+
 ## Token Usage in Template Files
+
 The E-mail Template files are parsed with the Django Template framework, so it's possible to use the Django template language. Refer to the (Django documentation)[https://docs.djangoproject.com/en/1.7/ref/templates/] for detailed instructions.
 Basically you can use **tokens** to personalize the templates. Currently, these tokens are available:
+
 <table>
 <tr><td>{{alert_time}}</td><td>Time when the incident has been created</td></tr>
 <tr><td>{{alert}}</td><td>Name of the alert (saved search)</td></tr>
