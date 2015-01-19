@@ -51,3 +51,18 @@ Basically you can use **tokens** to personalize the templates. Currently, these 
 **Note:** Currently, the tokes have to be surrounded by {{ ... }} instead of $...$ as it's common by Splunk. We are aware of this situation and will provide a solution in upcoming releases. We are also aware, that not all of the tokens available by Splunk's alert e-mail mechanism (http://docs.splunk.com/Documentation/Splunk/6.2.1/Alert/Setupalertactions#Tokens_available_for_email_notifications) are available. Those will be available as well in a future release of the Alert Manager.
 
 # Configure E-Mail Settings
+In order to link E-Mail templates to alert and whose actions, refresh the **E-Mail Settings** page first after configuring the templates.
+
+If you already have configured Incident settings for your alerts (check the **Incident Settings** page), the alerts should already appear in the **E-Mail Settings** panel. If they don't show up, configure the Incident settings first.
+
+As soon as the alerts appear in the **E-Mail Settings** panel, you can select a template with the dropdown for each action (e.g. "notify_user_template"). Click "Save Settings" to save your selection.
+
+**Note:** Initially, you have to configure _all_ alerts and templates to be able to save the settings.
+
+## Available Actions ##
+Currently, the Alert Manager supports these actions / stages in the incident process, where e-mail can be sent:
+<table>
+<tr><td><strong>Action name</strong><td><strong>Description</strong></td><td><strong>Additional conditions</strong></td></tr>
+<tr><td>notify_user</td><td>Send an e-mail notification whenever an incident has been created and assigned or auto-assigned to a user</td><td></tr>
+</table>
+
