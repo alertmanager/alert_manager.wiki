@@ -75,7 +75,7 @@ To store the new incident configuration, _Save settings_ has to be selected. Bef
 A category and a subcategory can be defined for every incident.
 
 ## Tags
-Tags have to be entered as a space separated list.
+Tags have to be entered as a space separated list. If no tags are entered, the field will show the value of [untagged].
 
 ## Priority
 A priority can be assigned to an alert. Following values are available: unknown, low, medium, high, critical.
