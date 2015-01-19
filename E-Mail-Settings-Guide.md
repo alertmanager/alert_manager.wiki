@@ -33,7 +33,7 @@ To add new templates, follow these steps:
 
 ## Token Usage in Template Files
 
-The E-mail Template files are parsed with the Django Template framework, so it's possible to use the Django template language. Refer to the (Django documentation)[https://docs.djangoproject.com/en/1.7/ref/templates/] for detailed instructions.
+The E-mail Template files are parsed with the Django Template framework, so it's possible to use the Django template language. Refer to the [Django documentation](https://docs.djangoproject.com/en/1.7/ref/templates/) for detailed instructions.
 Basically you can use **tokens** to personalize the templates. Currently, these tokens are available:
 
 <table>
