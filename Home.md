@@ -4,6 +4,7 @@ There are a few important sub-pages we'd like to highlight:
 
 1. [Installation Guide](https://github.com/simcen/alert_manager/wiki/Installation-Guide)
 2. [Configuration Guide](https://github.com/simcen/alert_manager/wiki/Configuration-Guide)
+2. [E-Mail Settings Guide](https://github.com/simcen/alert_manager/wiki/E-Mail-Settings-Guide)
 3. [User Guide](https://github.com/simcen/alert_manager/wiki/User-Guide)
 4. [Demo Data Configuration Guide](https://github.com/simcen/alert_manager/wiki/Demo-Data-Configuration-Guide)
 5. [FAQ](https://github.com/simcen/alert_manager/wiki/Frequently-Asked-Questions-(FAQ))
