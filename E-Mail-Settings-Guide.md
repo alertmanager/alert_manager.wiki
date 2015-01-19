@@ -12,6 +12,36 @@ Open the **E-Mail Settings** view in the Alert Manager app and scroll down to th
 ## Modify default templates
 It's possible to modify the default templates. Just add your personal settings to the configuration table in the **E-Mail Templates** panel and hit "Save Templates".
 
+To modify the message body template, make a copy of the template first:
 
+1. Go to $SPLUNK_HOME/etc/apps/alert_manager/default/templates
+2. Copy the template you want to modify to $SPLUNK_HOME/etc/apps/alert_manager/local/templates
+3. Modify and save the template file (e.g. notify_user.html) only on the local/templates folder
+
+## Create new templates
+To add new templates, follow these steps:
+
+1. Create a new file with ".html" extension (without quotes) and place it under $SPLUNK_HOME/etc/apps/alert_manager/local/templates
+2. Reload the **E-Mail Settings** page and scroll down to the **E-Mail Templates** panel
+3. Add a new row with a right-click on an existing row and click "Insert row below"
+4. Fill all the cells with your personal settings
+5. Click "Save Templates"
+
+## Token Usage in Template Files
+The E-mail Template files are parsed with the Django Template framework, so it's possible to use the Django template language. Refer to the (Django documentation)[https://docs.djangoproject.com/en/1.7/ref/templates/] for detailed instructions.
+Basically you can use **tokens** to personalize the templates. Currently, these tokens are available:
+<table>
+<tr><td>{{alert_time}}</td><td>Time when the incident has been created</td></tr>
+<tr><td>{{alert}}</td><td>Name of the alert (saved search)</td></tr>
+<tr><td>{{owner}}</td><td>Name of the user the incident has been assigned to</td></tr>
+<tr><td>{{app}}</td><td>Name of the app where the alert is saved in</td></tr>
+<tr><td>{{category}}</td><td>Incident category from Incident Settings</td></tr>
+<tr><td>{{subcategory}}</td><td>Incident subcategory from Incident Settings</td></tr>
+<tr><td>{{tags}}</td><td>Incident Tags from Incident Settings</td></tr>
+<tr><td>{{results_link}}</td><td>Link to the alert results</td></tr>
+<tr><td>{{view_link}}</td><td>Link to the alert</td></tr>
+</table>
+
+**Note:** Currently, the tokes have to be surrounded by {{ ... }} instead of $...$ as it's common by Splunk. We are aware of this situation and will provide a solution in upcoming releases. We are also aware, that not all of the tokens available by Splunk's alert e-mail mechanism (http://docs.splunk.com/Documentation/Splunk/6.2.1/Alert/Setupalertactions#Tokens_available_for_email_notifications) are available. Those will be available as well in a future release of the Alert Manager.
 
 # Configure E-Mail Settings
