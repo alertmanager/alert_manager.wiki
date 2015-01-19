@@ -5,9 +5,12 @@ At this point, it's important to understand the relation between the settings:
 - **E-Mail Settings** link templates to alerts and whose actions.
 
 # Configure E-Mail Templates
-Open the **E-Mail Settings** view in the Alert Manager app and scroll down to the **E-Mail Templates** view.
+Open the **E-Mail Settings** view in the Alert Manager app and scroll down to the **E-Mail Templates** panel.
 
 **IMPORTANT**: Since there is a known-limitation, you have to load the default template once before you're able to send notifications. To do so, just click "Save Templates" without any modification. This will create an entry for the "notify_user" default template in the KV store.
+
+## Modify default templates
+It's possible to modify the default templates. Just add your personal settings to the configuration table in the **E-Mail Templates** panel and hit "Save Templates".
 
 
 
