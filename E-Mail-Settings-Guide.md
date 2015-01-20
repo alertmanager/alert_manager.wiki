@@ -28,7 +28,7 @@ To add new templates, follow these steps:
 5. Click "Save Templates"
 
 **Notes:**
-- The "email_from" field can contain either an email address only, e.g. "foo@bar.com" (without quotes), or a full-qualified SMTP from-address including a name, e.g. "Foo Bar <foo@bar.com>" (without quotes)
+- The "email_from" field can contain either an email address only, e.g. "foo@bar.com" (without quotes), or a full-qualified SMTP from-address including a name, e.g. "Foo Bar <<foo@bar.com>>" (without quotes)
 - The "email_subject" string will be parsed as Django template as well, so it can contain tokens
 
 ## Token Usage in Template Files
