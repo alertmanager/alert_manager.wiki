@@ -12,7 +12,7 @@
 		<tr><td>medium</td><td>medium</td><td>medium</td></tr>
 		<tr><td>medium</td><td>high</td><td>high</td></tr>
 		<tr><td>high</td><td>low</td><td>high</td></tr>
-		<tr><td>high</td><td>medium</td><td>medium</td></tr>
-		<tr><td>high</td><td>high</td><td>high</td></tr>
+		<tr><td>high</td><td>medium</td><td>high</td></tr>
+		<tr><td>high</td><td>high</td><td>critical</td></tr>
 	</tbody>
 </table>
