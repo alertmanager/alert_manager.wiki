@@ -3,7 +3,7 @@
 ## What is the difference between severity, impact, urgency and priority?
 There are many naming standards to classify incidents. _Alert Manager_ follows ITIL framework naming, where priority is calculated from impact and urgency ( impact x urgency = priority ). To simplify configuration we use Splunk's alert serverity setting (or «alert.severity» property in savedsearches.conf) as the impact level. The urgency is taken from the incident configuration's default urgency setting, or, if the alert has a field urgency with a valid setting, from the alert's result. For alerts with multiple urgencies, the first urgency level is taken. Urgencies can be overridden manually after an incident has been created.
 
-The incident's priority is calculated with the help of the alert_priority lookup table based on the alert's severity reps. impact and the inicident's urgency. The default matrix can be found [in a seperate wiki page](https://github.com/simcen/alert_manager/wiki/Severity---Priority---Urgency-translation-(Sample)).
+The incident's priority is calculated with the help of the alert_priority lookup table based on the alert's severity reps. impact and the inicident's urgency. The default matrix can be found [in a seperate wiki page](https://github.com/simcen/alert_manager/wiki/Impact---Urgency---Priority-translation-(Sample)).
 
 ## Why do I have to create a symbolic link in $SPLUNK_HOME/bin/scripts?
 The alert manager script (alert_handler.py) is used "globally", so independent to an app. Alert scripts not bound to an app need to be place in $SPLUNK_HOME/bin/scripts. To ensure app updates of the alert manager getting correctly installed, we decided to leave to script itself in the app folder and just symlink it so it can be used from anywhere.
