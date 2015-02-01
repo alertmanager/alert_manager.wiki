@@ -5,6 +5,10 @@
 * E-Mail notifications based on templates
 
 # Milestone v1.1
+* Use ITIL naming for impact, urgency and status
+* Fix Per-Result-Alerting
+
+# Milestone v1.2
 * Custom incident handler
 	- Add custom python code whenever alert events occur, such as create new incident, assign to another user or change status and priority
 	- Manage external ticketing systems
