@@ -7,7 +7,7 @@ The incident posture is used to give an overview about incidents.
 ![Incident Posture](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_posture.png)
 
 ## Incident Trends
-The top part of the incident posture shows all open incidents within the selected time range. The number of open incidents are split into urgency levels (informational, low, medium, high and critical). A small number prefixed with a positive/negative sign, displays the difference of open incidents compared to the previous time period. 
+The top part of the incident posture shows all open incidents within the selected time range. The number of open incidents are split into ITIL priority levels (informational, low, medium, high and critical). A small number prefixed with a positive/negative sign, displays the difference of open incidents compared to the previous time period. 
 
 E.g. if the time-picker is set to "Last 24 hours", the increase/decrease of the count of open incidents compared to the previous 24 hours of the selected timerange is displayed. 
 
@@ -18,11 +18,11 @@ The lower section of the incident posture shows information about incidents. A f
 
 For each incident, additional details can be displayed by clicking on the arrow icon in the `i` column. A detail view is then opened.
 
-This view shows meta-data about the incident (Details), as well as table containing information about status changes of the incident (History).
+This view shows meta-data about the incident (Details), the Alert Description, as well as table containing information about status changes of the incident (History).
 
 ![Incident Posture Details](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_posture_details.png)
 
-To edit the owner, status or priority of the incident press the edit icon ![Edit Icon](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/edit_icon.png). This will open a dialogue window, where the priority, owner or status can be changed. Optionally a comment can be added.
+To edit the owner, status or urgency of the incident press the edit icon ![Edit Icon](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/edit_icon.png). This will open a dialogue window, where the urgency, owner or status can be changed. Optionally a comment can be added.
 
 ![Incident Posture Edit](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_posture_edit.png)
 
@@ -42,9 +42,9 @@ _Alert Manager_ contains a set of reports to get an overview about incidents and
 
 The incident overview dashboard shows a timechart about incidents a user-defined timerange.
 
-The timechart can be split by alert, category, severity, status, urgency, priority and owner.
+The timechart can be split by alert, category, impact, status, urgency, priority and owner.
 
-Three charts show incidents by urgency, statsus and owner over the selected time-range.
+Three charts show incidents by priority, status and owner over the selected time-range.
 
 ![Incident Overview](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_overview.png)
 
