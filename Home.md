@@ -15,6 +15,7 @@ The Alert Manager adds simple incident workflows to Splunk. The general purpose 
 - Awareness of your current operational situation with the incident posture dashboard
 - Analyze root cause of incidents with only a few clicks
 - Review and adjust the urgency of incidents to improve operations scheduling
+- ITIL based _impact_ x _urgency_ = _priority_ matrix to classify incidents
 - Dispatch incidents to the person in charge
 - Track and report incident workflow KPIs
 - Tag and categorize incidents
