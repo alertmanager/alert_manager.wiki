@@ -24,7 +24,7 @@ This view shows meta-data about the incident (Details), the Alert Description, a
 
 To edit the owner, status or urgency of the incident press the edit icon ![Edit Icon](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/edit_icon.png). This will open a dialogue window, where the urgency, owner or status can be changed. Optionally a comment can be added.
 
-![Incident Posture Edit](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_posture_edit.png)
+![Incident Posture Edit](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/edit_incident.png)
 
 ## Drilldown
 Drilldowns can be used to find information about the cause of an incident. There are two ways to run drilldowns.
