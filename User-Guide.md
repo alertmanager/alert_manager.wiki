@@ -78,4 +78,4 @@ The average duration KPI chart can be adjusted and filtered by time-range, statu
 # Data Model
 _Alert Manager_ delivers its own datamodel `Alert Manager`. The data model objects can be directly accessed through the App's Pivot menu.
 
-![Datamodel](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/datamodel.png)
+![Datamodel](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/data_model.png)
