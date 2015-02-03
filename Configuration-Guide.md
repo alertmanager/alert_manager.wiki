@@ -64,6 +64,8 @@ The scheduled alert has to run a scripted alert script `alert_handler.py`. Enabl
 
 The alert has to be run by a user with the alert_manager role. This is needed for the `alert_handler.py` script to be able to ingest alert metadata into the index `alerts`.
 
+![](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/search_settings.png)
+
 # Configure Incident Settings
 By default, the table shows all alerts that are managed by _Alert Manager_ (indicated by the _key column). Depending on the App context drop-down selection, alerts that are readable by the logged in user's role, are displayed. Unmanaged alerts do not yet have a _key set.  
 
