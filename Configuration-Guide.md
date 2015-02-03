@@ -90,6 +90,3 @@ Checkbox to enable/disable auto-assignment. If auto_assigned is enabled under co
 If auto_ttl_resolve is selected, the incident will be closed, after the alert has expired.
 
 If auto_previous_resolve is selected, previously opened incident with the same alert name, and status new will be automatically resolved.
-
-## Note
-The current release will create only one incident per alert, even when "Per Result" is defined for the alert search. Alert scripts will still run per result.
