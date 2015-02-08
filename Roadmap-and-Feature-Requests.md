@@ -8,7 +8,10 @@
 * Use ITIL naming for impact, urgency and priority
 * Fix Per-Result-Alerting
 
-# Milestone v1.2
+# Milestone v1.2 (Internal release)
+* Code refactoring (OO-style)
+
+# Milestone v1.3
 * Improve e-mail notifications
 	- Multiple recipients
 	- Add more actions
@@ -17,12 +20,11 @@
 * Batch export view
 * Enable/disable notifications for built-in users
 
-# Milestone v1.3
+# Milestone v1.4
 * Incident suppression rules
 * Auto resolve when custom condition is met
 
 # Milestone v2.0
-* Code refactoring (OO-style)
 * Re-think settings layout
 
 
