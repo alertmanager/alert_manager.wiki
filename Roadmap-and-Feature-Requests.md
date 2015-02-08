@@ -1,17 +1,30 @@
-# Roadmap 
+# Roadmap Planning
 # Milestone v1.0
-* Enrich alert with fields from search
-	- Incident enrichment with fields from underlying alert results for more accurate incident filtering (e.g. list all incident related to a specific host)
 * E-Mail notifications based on templates
 
 # Milestone v1.1
-* Use ITIL naming for impact, urgency and status
+* Enrich alert with fields from search
+	- Incident enrichment with fields from underlying alert results for more accurate incident filtering (e.g. list all incident related to a specific host)
+* Use ITIL naming for impact, urgency and priority
 * Fix Per-Result-Alerting
 
 # Milestone v1.2
-* Custom incident handler
-	- Add custom python code whenever alert events occur, such as create new incident, assign to another user or change status and priority
-	- Manage external ticketing systems
+* Improve e-mail notifications
+	- Multiple recipients
+	- Add more actions
+	- Template editor
+* Alert scenario auto_subsequent_resolve
+* Batch export view
+* Enable/disable notifications for built-in users
+
+# Milestone v1.3
+* Incident suppression rules
+* Auto resolve when custom condition is met
+
+# Milestone v2.0
+* Code refactoring (OO-style)
+* Re-think settings layout
+
 
 # Feature Requests
 # Prio 1
@@ -23,6 +36,9 @@
 	- Respect permissions on alerts and user them in the alert manager
 	- Define capabilities to control alert manager access
 	- Integrate well-known Splunk permissions from alerts (saved searches)
+* Custom incident handler
+	- Add custom python code whenever alert events occur, such as create new incident, assign to another user or change status and priority
+	- Manage external ticketing systems
 
 # Unsorted
 * Support for customized workflow
