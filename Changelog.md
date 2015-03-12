@@ -1,4 +1,37 @@
 # Changelog
+- **2015-01-30** simon@balz.me
+	- Changed incident posture to be able to modify the urgency of an incident
+	- Updated macros to correctly list and count incidents with their new urgency
+	- Finished ITIL implementation (translate severity -> impact with lookup, read urgency from results, translate impact+urgency -> priority)
+	- Fixed incident_details macro to correctly display urgency changes
+	- Fixed KPI dashboard according the latest changes
+	- Fixed a bug in auto_assign where wrong status was set
+	- Fixed result parsing in e-mail notification templates
+	- Fixed alert_manager_scheduler to log incident_id instead of job_id
+- **2015-01-29** simon@balz.me
+	- Renamed alert_settings collection to incident_settings
+	- Several object name refactoring for better patency
+	- Removed severity_id / severity but added impact, urgency and priority. Changed incident_posture and all dependant objects accordingly
+	- Updated alert_handler to parse urgency from results or falling back to the default configuration
+- **2015-01-28** simon@balz.me
+	- Added results to e-mail notification context, available as result.* in the django template
+	- Fixed auto_previous_resolve to only resolve incidents who are created before
+	- Added incident_id to incident results collection
+	- Added search command "loadincidentresults" and changed incident posture to load results on drilldown form collection with it
+- **2015-01-27** simon@balz.me
+	- Fixed a regression bug in alert_handler.py where it doesn't fall back to "unassigned" when auto_assign isn't active
+	- Fixed auto_previous_resolve and notify_user after refactoring
+- **2015-01-26** simon@balz.me
+	- Added unique id to incidents and for log statements
+	- Changed incident posture to use new incident_id, added incident_id to the alert_manager datamodel
+- **2015-01-25** mika.borner@gmail.com
+	- Adding per result incident creation. Introducing result_id attribute.
+	- Start of huge refactoring of alert_handler.py
+	- Fixed some easy to solve bugs due to per-result improvements. Still many UI bugs
+	- Moved incident metadata from lookup tables to incident collection
+	- Alert results will be stored in incident_results collection
+	- Started incorporating result_id field into dashboards (not yet finished)
+	- Note: auto_ttl_resolve and auto_previous_resolve not yet working
 - **2105-01-18** mika.borner@gmail.com
 	- Fixed per-result alert handling
 	- Fixed tags bug
