@@ -56,3 +56,10 @@ In order to customize your E-mail notifications, there are several variables and
 </table>
 
 ## Results
+
+Results are present as array named "**result**". The array can be looped with "for" loops (see Jinja2 documentation for detailed instructions).
+<table>
+<tr><td>{{result.0.myfieldname}}</td><td>Reference to the first occurence of myfieldname.</td></tr>
+</table>
+
+**Note:** When using "For each result" as trigger execute action, the "result" array only contains one entry, with the fields of the result. To access them, use "{{result.0.yourfieldname}}" (without quotes).
