@@ -10,6 +10,7 @@ E-Mail templates for the Alert Manager are kept as files in two different locati
 
 # How to add a new templates
 To add a new template to the Alert Manager, follow these steps:
+
 1. Create the template file and save it with ".html" extension
 2. Place the template file in $SPLUNK_HOME/etc/apps/alert_manager/local/templates
 3. Go to the Alert Manager, open Settings > E-Mail Templates
