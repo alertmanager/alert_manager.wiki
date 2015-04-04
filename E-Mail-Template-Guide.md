@@ -32,7 +32,27 @@ If you for example wanted to include your company logo in the E-mail notificatio
 
 **Note:** It's important to add the "@splunk" extension (or any other extension with a leading @-sign) in order to get the embedded attachments correctly working. Especially GMail doesn't display embedded images without this extension.
 
-# List of available variables
+# Variables and Data
+In order to customize your E-mail notifications, there are several variables and data arrays available to be used.
+
+## Static Variables
 <table>
-<
+<tr><td>{{alert_time}}</td><td>Epoch timestamp when the incident has been created</td></tr>
+<tr><td>{{owner}}</td><td>Name of the user the incident is currently assigned to</td></tr>
+<tr><td>{{name}}</td><td>Name of the alert (saved search)</td></tr>
+<tr><td>{{alert.impact}}</td><td>Impact of the incident</td>
+<tr><td>{{alert.urgency}}</td><td>Urgency of the incident</td>
+<tr><td>{{alert.priority}}</td><td>Priority of the incident</td>
+<tr><td>{{alert.expires}}</td><td>Time-to-live (TTL) of the incident</td>
+<tr><td>{{app}}</td><td>Name of the app where the alert is saved in</td></tr>
+<tr><td>{{category}}</td><td>Incident category from Incident Settings</td></tr>
+<tr><td>{{subcategory}}</td><td>Incident subcategory from Incident Settings</td></tr>
+<tr><td>{{tags}}</td><td>Incident Tags from Incident Settings</td></tr>
+<tr><td>{{results_link}}</td><td>Link to the alert results</td></tr>
+<tr><td>{{view_link}}</td><td>Link to the alert</td></tr>
+<tr><td>{{server.version}}</td><td>Splunk version</td></tr>
+<tr><td>{{server.build}}</td><td>Splunk build number</td></tr>
+<tr><td>{{server.serverName}}</td><td>Server name of the machine sending the notification</td></tr>
 </table>
+
+## Results
