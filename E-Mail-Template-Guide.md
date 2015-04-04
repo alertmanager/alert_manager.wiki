@@ -27,6 +27,7 @@ The Alert Manager notification system allows to attach static files to E-mail no
 If you for example wanted to include your company logo in the E-mail notification footer, you can embed any image or other attachment in the template using the "CID" notification.
 
 **Example:**
+
 1. Upload a file named "yourcompanylogo.png" to the Splunk server at _$SPLUNK_HOME/etc/apps/alert_manager/local/templates_
 2. Add an image tag to the HTML E-mail template:
 `<img src="cid:yourcompanylogo.png@splunk" alt="Your Company Ltd." /><br>`
