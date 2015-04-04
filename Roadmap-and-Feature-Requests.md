@@ -8,17 +8,19 @@
 * Use ITIL naming for impact, urgency and priority
 * Fix Per-Result-Alerting
 
-# Milestone v1.2 (Internal release)
-* Code refactoring (OO-style)
-
-# Milestone v1.3
+# Milestone v1.2
 * Improve e-mail notifications
 	- Multiple recipients
 	- Add more actions
-	- Template editor
+
+# Milestone v1.3 (Internal release)
+* Code refactoring (OO-style)
+
+# Milestone v1.4
 * Alert scenario auto_subsequent_resolve
 * Batch export view
 * Enable/disable notifications for built-in users
+* Template editor
 
 # Milestone v1.4
 * Incident suppression rules
@@ -30,7 +32,7 @@
 
 # Feature Requests
 # Prio 1
-*
+* Configurable priorities and single values in incident posture
 
 # Prio 2
 * Add detailed permission schema
