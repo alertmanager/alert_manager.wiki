@@ -17,12 +17,13 @@
 * Code refactoring (OO-style)
 
 # Milestone v1.4
+* Incident title
 * Alert scenario auto_subsequent_resolve
-* Batch export view
+* Incident Export / Batch export
 * Enable/disable notifications for built-in users
 * Template editor
 
-# Milestone v1.4
+# Milestone v1.5
 * Incident suppression rules
 * Auto resolve when custom condition is met
 
