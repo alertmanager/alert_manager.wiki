@@ -17,6 +17,7 @@
 * Code refactoring (OO-style)
 
 # Milestone v1.4
+* Filter criteria for notifications (e.g. only send notification when priority=high)
 * Incident title
 * Alert scenario auto_subsequent_resolve
 * Incident Export / Batch export
