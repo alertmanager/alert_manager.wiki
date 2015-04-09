@@ -12,6 +12,8 @@
 * Improve e-mail notifications
 	- Multiple recipients
 	- Add more actions
+	- Add more default tokes for templates (recipient, sender, user name of current assignee, ...)
+* Add user name to user settings
 
 # Milestone v1.3 (Internal release)
 * Code refactoring (OO-style)
