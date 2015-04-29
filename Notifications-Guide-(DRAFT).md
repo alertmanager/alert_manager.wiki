@@ -9,6 +9,7 @@
 # Events
 <table>
 <tr><td>incident_created</td><td></td></tr>
+<tr><td>incident_suppressed</td><td></td></tr>
 <tr><td>incident_auto_assigned</td><td></td></tr>
 <tr><td>incident_assigned</td><td></td></tr>
 <tr><td>incident_changed</td><td></td></tr>
