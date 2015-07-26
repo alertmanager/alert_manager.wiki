@@ -1,4 +1,4 @@
-# ** DRAFT for v1.2 **
+# ** DRAFT for v2.0 **
 
 # Introduction
 
