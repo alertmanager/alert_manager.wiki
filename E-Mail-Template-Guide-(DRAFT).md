@@ -24,8 +24,8 @@ To add a new template to the Alert Manager, follow these steps:
 7. Manually add a list of templates (space separated)
 8. Click "Save Templates"
 
-# Attachements
-The Alert Manager notification system allows to attach static files to E-mail notifications. Attachement files should be stored at _$SPLUNK_HOME/etc/apps/alert_manager/local/templates_. 
+# Attachments
+The Alert Manager notification system allows to attach static files to E-mail notifications. Attachment files should be stored at _$SPLUNK_HOME/etc/apps/alert_manager/local/templates_. 
 
 ## Embedded Attachments
 If you for example wanted to include your company logo in the E-mail notification footer, you can embed any image or other attachment in the template using the "CID" notification.
