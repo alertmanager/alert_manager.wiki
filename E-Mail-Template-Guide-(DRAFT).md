@@ -20,7 +20,7 @@ To add a new template to the Alert Manager, follow these steps:
 3. Go to the Alert Manager, open Settings > E-Mail Templates
 4. Add a name for the template. Don't use white spaces or other special characters than "-" or "_" in the template name.
 5. Select the content type of the template
-6. Set a subject. **Note:** You can use variable substitution in the subject as well! (e.g. {{name}} for the name of the saved search)
+6. Set a subject. **Note:** You can use variable substitution in the subject as well! (e.g. {{name}} for the name of the saved search or {{result.0.fieldname}} to include data from results)
 7. Manually add a list of templates (space separated)
 8. Click "Save Templates"
 
