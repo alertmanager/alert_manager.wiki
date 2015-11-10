@@ -16,5 +16,5 @@
 <tr><td>incident_resolved</td><td></td></tr>
 <tr><td>incident_auto_previous_resolved</td><td></td></tr>
 <tr><td>incident_auto_ttl_resolved</td><td></td></tr>
-<tr><td>auto_suppress_resolve</td><td></td></tr>
+<tr><td>incident_auto_suppress_resolved</td><td></td></tr>
 </table>
