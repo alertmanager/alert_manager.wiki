@@ -36,6 +36,38 @@
 	- First working version
 
 # Changelog
+- **2015-02-10** simon@balz.me
+	- Fixed trend timerange to depend on timepicker in incident posture
+- **2015-02-04** simon@balz.me
+	- Improved inicdent list when tags are empty
+- **2015-02-04** mika.borner@gmail.com
+	- Fixed issue #60
+- **2015-02-03** simon@balz.me
+	- Added support to display selected fields in incident row expansion on incident_posture
+- **2015-02-01** simon@balz.me
+	- Prepared CsvResultParser for per-result fixing
+	- Code optimizations
+	- Improved email notifications to support multi value fields
+	- Added alert description to incident details
+	- Added support for sorted field list in incident results
+- **2015-02-01** mika.borner@gmail.com
+	- Fixed per-result incident creation for all alerting types
+- **2015-02-10** simon@balz.me
+	- Fixed trend timerange to depend on timepicker in incident posture
+- **2015-02-04** simon@balz.me
+	- Improved inicdent list when tags are empty
+- **2015-02-04** mika.borner@gmail.com
+	- Fixed issue #60
+- **2015-02-03** simon@balz.me
+	- Added support to display selected fields in incident row expansion on incident_posture
+- **2015-02-01** simon@balz.me
+	- Prepared CsvResultParser for per-result fixing
+	- Code optimizations
+	- Improved email notifications to support multi value fields
+	- Added alert description to incident details
+	- Added support for sorted field list in incident results
+- **2015-02-01** mika.borner@gmail.com
+	- Fixed per-result incident creation for all alerting types
 - **2015-01-30** simon@balz.me
 	- Changed incident posture to be able to modify the urgency of an incident
 	- Updated macros to correctly list and count incidents with their new urgency
