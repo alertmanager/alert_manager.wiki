@@ -1,3 +1,40 @@
+# Release Notes
+- **v0.10**	/	2015-01-04
+	- Bugfix & optimization release
+- **v0.9**	/	2014-12-28
+	- Lots of bugfixes
+	- New KPI dashboard with sankey visualization
+	- Full support to add/remove alert manager users
+	- Improved app setup (check for index existence) and configuration (configure which user directories should be used)
+	- Removed hardcoded index from searches
+- **v0.8**	/	2014-12-26
+	- Minor bugfixes & enhancements
+	- Documentation improvements
+	- App for demo data
+- **v0.7**	/	2014-12-21
+	- Trend indicators for single values in incident posture dashboard
+	- Full Windows support
+	- Bugfixes
+- **v0.6**	/	2014-12-18
+	- New TA for distributed Splunk environment support
+	- Improved incident settings (former alert settings) to work with non-global visible alerts
+	- Added incident change events and KPI reporting based on them;
+- **v0.5**	/	2014-12-16
+	- Added change incidents (workflow, priority) feature
+	- Indexed events on incident creation or update
+	- Bugfixes
+- **v0.4**	/	2014-12-14
+	- Again a lot of updates and improvements
+	- CIM compliancy
+	- Ability to run classical alert scripts; incident categorization and tagging
+	- ES-like urgency calculation; many UI improvements
+- **v0.3**	/	2014-12-10
+	- Release with major improvements (better see changelog :-) )
+- **v0.2**	/	2014-12-07
+	- Added config parsing (alert_manager.conf)
+- **v0.1**	/	2014-12-07
+	- First working version
+
 # Changelog
 - **2015-01-30** simon@balz.me
 	- Changed incident posture to be able to modify the urgency of an incident
