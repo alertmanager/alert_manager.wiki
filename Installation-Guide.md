@@ -1,3 +1,6 @@
+**Note:** The documentation for Alert Manager v2.0 has been relocated to http://docs.alertmanager.info/Documentation
+
+
 # Introduction
 This topic provides technical explanations around the _Alert Manager_ App.
 
