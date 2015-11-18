@@ -1,3 +1,6 @@
+**Note:** The documentation for Alert Manager v2.0 has been relocated to http://docs.alertmanager.info/Documentation
+
+
 # Introduction
 One of the Alert Manager's key features is the ability to send e-mail notifications at different stages in the incident process. It allows to full white-label e-mails based on templates and make them organizable.
 At this point, it's important to understand the relation between the settings:
