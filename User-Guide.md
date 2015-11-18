@@ -1,3 +1,5 @@
+**Note:** The documentation for Alert Manager v2.0 has been relocated to http://docs.alertmanager.info/Documentation
+
 # Introduction
 This chapter describes the user interface of _Alert Manager_. The user interface consists of the incident posture and reporting functionality.
 
