@@ -1,3 +1,5 @@
+**Note:** The documentation for Alert Manager v2.0 has been relocated to http://docs.alertmanager.info/Documentation
+
 # Introduction
 
 The _Alert Manager_-App's main purpose is to extend Splunk's core alerting functionality with sophisticated incident workflows and reporting.
