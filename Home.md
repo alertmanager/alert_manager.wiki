@@ -1,5 +1,8 @@
 # Welcome
 Welcome to the Alert Manager wiki.
+
+*Note:* The documentation for Alert Manager v2.0 has been relocated to (http://docs.alertmanager.info/Documentation)
+
 There are a few important sub-pages we'd like to highlight:
 
 1. [Installation Guide](https://github.com/simcen/alert_manager/wiki/Installation-Guide)
