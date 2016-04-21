@@ -1,16 +1,7 @@
 # Welcome
 Welcome to the Alert Manager wiki.
 
-**Note:** The documentation for Alert Manager v2.0 has been relocated to http://docs.alertmanager.info/Documentation
-
-There are a few important sub-pages we'd like to highlight:
-
-1. [Installation Guide](https://github.com/simcen/alert_manager/wiki/Installation-Guide)
-2. [Configuration Guide](https://github.com/simcen/alert_manager/wiki/Configuration-Guide)
-2. [E-Mail Settings Guide](https://github.com/simcen/alert_manager/wiki/E-Mail-Settings-Guide)
-3. [User Guide](https://github.com/simcen/alert_manager/wiki/User-Guide)
-4. [Demo Data Configuration Guide](https://github.com/simcen/alert_manager/wiki/Demo-Data-Configuration-Guide)
-5. [FAQ](https://github.com/simcen/alert_manager/wiki/Frequently-Asked-Questions-(FAQ))
+**Note:** The documentation for Alert Manager has been relocated to http://docs.alertmanager.info/Documentation
 
 # Introducing the «Alert Manager»
 The Alert Manager adds simple incident workflows to Splunk. The general purpose is to provide a common app with dashboards in order to investigate fired alerts or notable events. It can be used with every Splunk alert and works as an extension on top of Splunk's built-in alerting mechanism. 
