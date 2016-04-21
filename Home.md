@@ -23,8 +23,6 @@ The Alert Manager adds simple incident workflows to Splunk. The general purpose 
 - Incidents can be configured to get auto-resolved when a new incident is created from the same alert
 - Incidents can be configured to get auto-resolved when the alert's ttl is reached
 
-## Limitations and Known Issues
-- E-mail notifications are currently very basic
 
 ## Roadmap
 - Custom incident handlers to extend the alert manager’s functionality
