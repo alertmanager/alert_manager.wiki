@@ -36,6 +36,29 @@
 	- First working version
 
 # Changelog
+- **2016-04-15** simon@balz.me
+	- Fixed wrong file permissions
+	- Fixed wrong default notification scheme seed format
+	- Added missing appIcon
+	- Fixed a bug where e-mail notifications we not sent correctly
+	- Fixed a bug where e-mails haven't been displayed correctly on iOS devices
+	- Fixed results_link and view_link in notification context
+- **2016-04-14** simon@balz.me
+	- Fixed a bug to reenable inline drilldown on Incident Posture again (Splunk 6.4 compatibility)
+	- Merged a pull request to properly support SMTP authentication
+	- Fixed a bug where an urgency field in results lead into an error
+	- Fixed wrong modular alert description
+	- Removed legacy scripted alert action
+	- Merged pull request for better quotation in incident posture
+	- Improved alert filter populating search
+	- Fixed a bug where not all built-in users are shown in the incident edit modal
+	- Fixed incident posture to refresh single values automatically
+	- Fixed a bug where Alert Manager internal users were not show in incident edit modal
+- **2016-01-07** simon@balz.me
+	- Fixed localization support (thx to mkldon)
+	- Changed alert column in incident settings to read-only
+	- Fixed a bug where token syntax in notifications doesn't work
+	- Fixed notifications to support multi-valued fields or comma-separated list of recipients
 - **2015-11-23** simon@balz.me
 	- Fixed a bug where the token syntax wasn't parsed correctly in notification scheme template references
 - **2015-11-09** simon@balz.me
