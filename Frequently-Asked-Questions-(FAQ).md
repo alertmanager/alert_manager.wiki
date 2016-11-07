@@ -1,1 +1,1 @@
-**Note:** The documentation for Alert Manager has been relocated to http://docs.alertmanager.info/Documentation
+**Note:** The FAQ for Alert Manager has been relocated to http://docs.alertmanager.info/en/feature-docs/faq/
